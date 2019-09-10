@@ -1,7 +1,7 @@
 # Welcome to the CS Calculator wiki!
 ### Simple and quick calculator with a beautiful design.
 Calculator is the essential tool for your smartphone, simple and easy to use with a sleek design - the perfect calculator for Android.
-
+![CS Calculator](https://github.com/mjmaurya/calculator/blob/master/ic_launcher-web.png)
 Characteristics :
 - A clear display format and easy to read.
 - An intuitive and attractive design that facilitates calculations every day.
